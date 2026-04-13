@@ -39,3 +39,5 @@ apps/backend/.env.production
 
 apps/frontend/.env
 apps/frontend/.env.production
+
+user-adella.pem
